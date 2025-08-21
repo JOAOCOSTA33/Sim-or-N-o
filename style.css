@@ -1,0 +1,60 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1c1b1b;
+}
+h1{
+    color: white;
+}
+
+.botoes{
+    justify-content: center;
+    gap: 100px;
+    position: relative; /* Para o botao se mover */
+    width: 400px;       /* define uma largura pro espaço de fuga */
+    height: 200px;      /* define uma altura pro espaço de fuga */
+    /* border: 1px solid #555;  só pra visualizar os limites */
+}
+
+button{
+    border: none;
+    font-size: 23px;
+}
+
+.btn-sim, .btn-nao{
+    position: absolute; /* permite mover com left/top */
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: rgb(185, 188, 188);
+    border-radius: 6px;
+    height: 30px;
+    width: 100px;
+}
+
+.btn-sim{
+    left: 50px;  /* posição inicial */
+    top: 80px;
+}
+
+.btn-nao{
+    left: 250px; /* posição inicial */
+    top: 80px;
+
+}
+
+.btn-nao:hover{
+    background-color: red;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.btn-sim:hover{
+    background-color: green;
+    cursor: pointer;
+    transition: 0.4s;
+}
